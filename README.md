@@ -55,7 +55,7 @@ while True:
     print(s.recv(1024).decode())
 ```
 ## Output
-<img width="1042" height="252" alt="image" src="https://github.com/user-attachments/assets/ebff551b-d65c-4ca1-9de0-2ef89eb60aa1" />
+
 
 ## Result
 Thus Execution of Network commands Performed 
