@@ -28,36 +28,48 @@ This commands includes
 
 ## Output
 **netstat**
-<img width="1756" height="1001" alt="image" src="https://github.com/user-attachments/assets/2ba2f819-a8db-4a2a-8fad-5b2c162fac03" />
+<img width="1907" height="1017" alt="image" src="https://github.com/user-attachments/assets/bbc00c03-24ca-45d0-b1d6-322a83af3bb8" />
+<img width="1907" height="996" alt="image" src="https://github.com/user-attachments/assets/2e1134b6-ac4e-4607-9d13-e61567e6e00f" />
+
+
 
 **ipconfig**
-<img width="1262" height="831" alt="image" src="https://github.com/user-attachments/assets/0f01f066-0f9e-4646-865f-dbe7984735f0" />
+<img width="1906" height="882" alt="image" src="https://github.com/user-attachments/assets/6f5e01ec-823c-405d-9872-a11d4790e8ee" />
+
 
 **ping**
-<img width="1345" height="385" alt="image" src="https://github.com/user-attachments/assets/a11fc69e-2c1f-460f-a88c-3998a17a83d8" />
+<img width="1891" height="356" alt="image" src="https://github.com/user-attachments/assets/2fe9cb8e-ef6e-4dfe-a88f-a039597ea1e0" />
+
 
 **tracert**
-<img width="1073" height="430" alt="image" src="https://github.com/user-attachments/assets/29e875ce-32f1-489e-a8af-3d02ad858b5a" />
+<img width="1896" height="466" alt="image" src="https://github.com/user-attachments/assets/5cfe5426-bf58-4285-817e-a8ede5d03725" />
 
 **nslookup**
-<img width="1190" height="946" alt="image" src="https://github.com/user-attachments/assets/64621f06-271c-4e3c-825d-a7b6366a2bf9" />
-<img width="1053" height="255" alt="image" src="https://github.com/user-attachments/assets/72717b73-0220-4cd6-97ae-0ec2c4b333ff" />
+<img width="1910" height="552" alt="image" src="https://github.com/user-attachments/assets/efb98c46-4a29-49ec-8fb0-6dfad65315ea" />
+<img width="1902" height="590" alt="image" src="https://github.com/user-attachments/assets/ded1db39-e086-47bb-9db5-9ed1512aedd0" />
+
 
 **getmac**
-<img width="1336" height="300" alt="image" src="https://github.com/user-attachments/assets/c1e5f599-d931-4aab-ac4a-f0901ff56248" />
+<img width="1917" height="515" alt="image" src="https://github.com/user-attachments/assets/e69adf3c-e1d9-40a9-ba83-9c6c781e7dbb" />
+
 
 **hostname**
-<img width="952" height="80" alt="image" src="https://github.com/user-attachments/assets/a3787564-3cda-4b80-932e-0f8544caaaa4" />
+<img width="1891" height="130" alt="image" src="https://github.com/user-attachments/assets/2fa5c654-2fb8-4f7c-b826-102475b9361c" />
+
 
 **nbtstat**
-<img width="1776" height="622" alt="image" src="https://github.com/user-attachments/assets/ca0df932-5e1c-4c3a-9693-e237edef2f9f" />
+<img width="1905" height="660" alt="image" src="https://github.com/user-attachments/assets/6cf5ed77-09fd-4036-9602-7adbd5102b1a" />
+
 
 **arp**
-<img width="1307" height="791" alt="image" src="https://github.com/user-attachments/assets/83fa8aa1-ee34-4c90-9348-133f1d1ffda0" />
+<img width="1895" height="821" alt="image" src="https://github.com/user-attachments/assets/6598f5f7-4dc5-40c2-8502-5e39a33ccada" />
+
 
 **systeminfo**
-<img width="1320" height="945" alt="image" src="https://github.com/user-attachments/assets/b3b9f2eb-e629-4d76-b8d0-7fa8f72fdfbd" />
-<img width="1881" height="1000" alt="image" src="https://github.com/user-attachments/assets/74f50cc1-f168-46ed-bb45-9282b4575fdd" />
+<img width="1910" height="1020" alt="image" src="https://github.com/user-attachments/assets/1b3a9543-26ea-45ff-9d6c-24b0f50cf946" />
+<img width="1906" height="1007" alt="image" src="https://github.com/user-attachments/assets/6d0c40a2-a37b-43d5-acc4-fc6b62a30823" />
+
+
 
 ## Result
 Thus Execution of Network commands Performed 
